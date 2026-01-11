@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurveAura - Your Style Companion</title>
+    <link rel="stylesheet" href="outfit.css">
+    
+</head>
+<body>
+    <!-- Login Page -->
+    <div class="login-container" id="loginPage">
+        <div class="login-box">
+            <div class="logo">
+                <h1>CurveAura</h1>
+                <p>Your Personal Style Companion</p>
+                <p style="font-size: 12px; color: #aaa; margin-top:5px;">(Any username/password works)</p>
+            </div>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Home Page -->
+    <div class="home-container" id="homePage">
+        <nav class="navbar">
+            <h1>CurveAura</h1>
+            <button class="logout-btn" id="logoutBtn">Logout</button>
+        </nav>
+
+        <div class="main-content">
+            <div class="filters-section">
+                <h2>Find Your Perfect Outfit</h2>
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="occasionFilter">Occasion</label>
+                        <select id="occasionFilter">
+                            <option value="all">All Occasions</option>
+                            <option value="casual">Casual</option>
+                            <option value="formal">Formal</option>
+                            <option value="party">Party</option>
+                            <option value="business">Business</option>
+                            <option value="wedding">Wedding</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="seasonFilter">Season</label>
+                        <select id="seasonFilter">
+                            <option value="all">All Seasons</option>
+                            <option value="spring">Spring</option>
+                            <option value="summer">Summer</option>
+                            <option value="fall">Fall</option>
+                            <option value="winter">Winter</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="typeFilter">Type</label>
+                        <select id="typeFilter">
+                            <option value="all">All Types</option>
+                            <option value="dress">Dress</option>
+                            <option value="suit">Suit</option>
+                            <option value="casual-wear">Casual Wear</option>
+                            <option value="ethnic">Ethnic</option>
+                            <option value="sportswear">Sportswear</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="colorFilter">Color</label>
+                        <select id="colorFilter">
+                            <option value="all">All Colors</option>
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                            <option value="red">Red</option>
+                            <option value="blue">Blue</option>
+                            <option value="green">Green</option>
+                            <option value="multi">Multicolor</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="genderFilter">Gender</label>
+                        <select id="genderFilter">
+                            <option value="all">All Genders</option>
+                            <option value="women">Women</option>
+                            <option value="men">Men</option>
+                            <option value="unisex">Unisex</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="outfits-grid" id="outfitsGrid"></div>
+            <div class="no-results" id="noResults" style="display: none;">
+                No outfits match your filters. Try different options!
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Page -->
+    <div class="detail-container" id="detailPage">
+        <nav class="navbar">
+            <h1>CurveAura</h1>
+            <button class="logout-btn" id="logoutBtn2">Logout</button>
+        </nav>
+
+        <div class="detail-content">
+            <button class="back-btn" id="backBtn">← Back to Outfits</button>
+            <div class="detail-card" id="detailCard">
+                <!-- Dynamic content will be inserted here -->
+            </div>
+        </div>
+    </div>
+    <script src="outfit.js"></script>
+</body>
+</html>
